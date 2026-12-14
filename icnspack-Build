@@ -1,0 +1,40 @@
+#!/bin/bash
+# Based on Icnspack-Builder by chris1111 (2020), MIT.
+# Credits: OpenCore Team, blackosx, pkdesign, pngquant.
+set -euo pipefail
+export PATH=/usr/bin:/bin:/usr/sbin:/sbin
+umask 077
+fail() { printf '%s\n' "$1" >&2; exit 1; }
+[[ $# -ge 2 && -d "$1" ]] || fail "Elige una carpeta y al menos una imagen PNG."
+dest=$(cd "$1" && pwd -P)
+shift
+tools=$(cd "$(dirname "$0")" && pwd -P)
+for tool in pngquant icnspack; do
+    [[ -x "$tools/$tool" ]] || fail "No se encuentra la herramienta $tool."
+done
+target="$dest/Resource.zip"
+[[ ! -e "$target" && ! -L "$target" ]] || fail "Ya existe Resource.zip. Elige otra carpeta o cambia el nombre del archivo existente."
+work=$(mktemp -d "$dest/.icns-es.XXXXXXXX") || fail "No se puede escribir en la carpeta elegida."
+trap 'rm -rf -- "$work"' EXIT
+mkdir "$work/Resource"
+for input in "$@"; do
+    name=${input##*/}
+    case "$name" in *.[Pp][Nn][Gg]) ;; *) fail "El archivo $name debe ser una imagen PNG." ;; esac
+    stem=${name%.*}
+    out="$work/Resource/$stem.icns"
+    [[ -n "$stem" && ! -e "$out" ]] || fail "Nombre vacío o repetido: $name"
+    info=$(sips -g format -g pixelWidth -g pixelHeight "$input" 2>/dev/null)
+    [[ "$info" == *"format: png"* ]] || fail "Imagen PNG no válida: $name"
+    w=$(awk '/^  pixelWidth:/ {print $2}' <<<"$info")
+    h=$(awk '/^  pixelHeight:/ {print $2}' <<<"$info")
+    [[ "$w" =~ ^[0-9]+$ && "$h" =~ ^[0-9]+$ ]] || fail "No se pueden leer las dimensiones de $name."
+    (( w >= 2 && h >= 2 )) || fail "Imagen demasiado pequeña: $name"
+    cp "$input" "$work/full.png"
+    sips -z "$((h/2))" "$((w/2))" "$input" --out "$work/small.png" >/dev/null
+    "$tools/pngquant" --quality=90 --ext=.png --force "$work/small.png" "$work/full.png" || fail "No se pudo optimizar $name."
+    "$tools/icnspack" "$out" "$work/small.png" "$work/full.png" || fail "No se pudo convertir $name."
+    [[ -s "$out" ]] || fail "No se generó el icono de $name."
+done
+(cd "$work" && zip -qr Resource.zip Resource)
+mv -n "$work/Resource.zip" "$target"
+[[ ! -e "$work/Resource.zip" ]] || fail "Ya existe Resource.zip. Elige otra carpeta."
