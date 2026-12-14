@@ -1,0 +1,7 @@
+"DefaultDropFilesPrompt" = "Suelta aquí tus imágenes PNG";
+"DefaultFindFilesPrompt" = "Buscar imágenes PNG";
+"NoOpenHandlerInformation" = "El script no incluye el controlador «on open» necesario para abrir archivos.";
+"NoOpenHandlerMessage" = "No se pueden abrir los archivos";
+"QuitButton" = "Salir";
+"RuntimeErrorInformation" = "%@";
+"RuntimeErrorMessage" = "Error al ejecutar el script";
