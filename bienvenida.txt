@@ -1,0 +1,21 @@
+Icnspack-Builder  ·  chris1111
+
+Crea iconos para los temas de OpenCanopy de OpenCore.
+
+Prepara tus imágenes PNG y pulsa Ejecutar. Arrástralas a la ventana y elige una carpeta donde guardar Resource.zip. Si ya existe, elige otra carpeta.
+
+Tamaños de referencia del proyecto original
+En píxeles, a 144 ppp. Para OpenCore 0.6.6 o posterior, según la guía original:
+
+Background.png   3840 × 2160 para 1080p
+Left.png y Right.png   80 × 80
+Selector.png   288 × 80
+
+Otros iconos
+Cursor.png   56 × 80
+Selected.png   288 × 288
+Resto de iconos   256 × 256
+
+En temas anteriores, Selector.png usaba 80 × 80. Comprueba las medidas de tu tema antes de sustituir los iconos.
+
+Conserva los nombres que espera OpenCanopy. Algunos ejemplos son Apple.png, ExtHardDrive.png, AppleRecv.png, ExtAppleRecv.png, HardDrive.png, AppleTM.png, Windows.png, Tool.png y Shell.png.
