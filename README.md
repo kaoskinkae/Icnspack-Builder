@@ -1,10 +1,10 @@
-# Icnspack-Builder · Spanish edition
+# Icnspack-Builder
 
 **[chris1111](https://github.com/chris1111)** created [Icnspack-Builder](https://github.com/chris1111/Icnspack-Builder) for OpenCore themes. The original repository is archived. Its author points to [OpenCanopy-Generator](https://github.com/chris1111/OpenCanopy-Generator) for newer work. This independent adaptation targets the older Icnspack-Builder only.
 
-[Descargar traducción](https://github.com/kaoskinkae/Icnspack-Builder-es/archive/refs/heads/main.zip) · [Guía en castellano](GUIA.md) · [Original releases](https://github.com/chris1111/Icnspack-Builder/releases)
+[Release 1.0](https://github.com/kaoskinkae/Icnspack-Builder/releases/tag/v1.0) · [Download ZIP](https://github.com/kaoskinkae/Icnspack-Builder/releases/download/v1.0/Icnspack-Builder-1.0.zip) · [Guía en castellano](GUIA.md) · [Original releases](https://github.com/chris1111/Icnspack-Builder/releases)
 
-[Shared with chris1111 for review](https://github.com/kaoskinkae/Icnspack-Builder-es/issues/1) on 14 December 2026 · [Translation ZIP](https://github.com/user-attachments/files/36305596/Icnspack-Builder-es.zip). Independent community edition, pending feedback.
+[Shared with chris1111 for review](https://github.com/kaoskinkae/Icnspack-Builder/issues/1) on 14 December 2026 · [Translation ZIP](https://github.com/user-attachments/files/36305596/Icnspack-Builder-es.zip). Independent community edition, pending feedback.
 
 ## What is included
 
