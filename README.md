@@ -14,7 +14,7 @@
 
 Run `bash preparar.sh` from the extracted directory on macOS with the original application in Applications. The script checks the original main.scpt fingerprint and creates a separate app beside the script. It only targets the tested package reporting version 1.0, build 1.1. The original Intel utilities must be present. The repository does not redistribute the app or its bundled executables.
 
-Both strings tables passed plist validation and the AppleScript compiled. The helper produced two ICNS files from square and rectangular PNG samples, including an accented filename. Checksums confirmed both inputs and an existing ZIP were preserved. Full graphical testing remains open.
+Both strings tables passed plist validation and the AppleScript compiled. The helper produced two ICNS files from square and rectangular PNG samples, including an accented filename. Checksums confirmed both inputs and an existing ZIP were preserved. The Spanish welcome screen, menu headings and drop prompt were verified on macOS. End-to-end testing through the graphical file picker remains open.
 
 ## Credits
 
