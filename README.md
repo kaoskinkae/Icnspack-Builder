@@ -4,6 +4,8 @@
 
 [Descargar traducción](https://github.com/kaoskinkae/Icnspack-Builder-es/archive/refs/heads/main.zip) · [Guía en castellano](GUIA.md) · [Original releases](https://github.com/chris1111/Icnspack-Builder/releases)
 
+[Shared with chris1111 for review](https://github.com/kaoskinkae/Icnspack-Builder-es/issues/1) on 14 December 2026 · [Translation ZIP](https://github.com/user-attachments/files/36305596/Icnspack-Builder-es.zip). Independent community edition, pending feedback.
+
 ## What is included
 
 - [Spanish resources](es.lproj) covering 74 menu entries and seven application messages. The original already included partial Spanish. This revision changes 45 values, including Paste, About and Open Recent.
