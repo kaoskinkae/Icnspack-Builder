@@ -1,6 +1,6 @@
 # Icnspack-Builder en castellano
 
-[Descarga el ZIP](https://github.com/kaoskinkae/Icnspack-Builder-es/archive/refs/heads/main.zip) y descomprímelo. Necesitas la aplicación original de [chris1111](https://github.com/chris1111/Icnspack-Builder) en Aplicaciones. Esta revisión es para Icnspack-Builder, no para OpenCanopy-Generator.
+[Descarga el ZIP](https://github.com/kaoskinkae/Icnspack-Builder/releases/download/v1.0/Icnspack-Builder-1.0.zip) y descomprímelo. Necesitas la aplicación original de [chris1111](https://github.com/chris1111/Icnspack-Builder) en Aplicaciones. Esta revisión es para Icnspack-Builder, no para OpenCanopy-Generator.
 
 1. Abre Terminal, escribe `bash` seguido de un espacio, arrastra `preparar.sh` a la ventana y pulsa Intro.
 2. Encontrarás **Icnspack-Builder ES.app** junto al script. Conserva el original. Si la versión es incompatible, el proceso se detiene.
