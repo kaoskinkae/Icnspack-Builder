@@ -13,6 +13,8 @@ trap 'rm -rf -- "$tmp"' EXIT
 osacompile -o "$tmp/main.scpt" main.applescript
 ditto "$source_app" "$tmp/copia.app"
 r="$tmp/copia.app/$resources"
+textutil -convert rtf -font Helvetica -fontsize 13 -encoding UTF-8 -output "$r/description.rtfd/TXT.rtf" bienvenida.txt
+sed -i '' 's/Build by /Creado por /g; s/Created from /Desarrollado con /g; s/Credit /Créditos: /g' "$r/Credits.html"
 cp es.lproj/*.strings "$r/es.lproj/"
 cp "$tmp/main.scpt" "$r/Scripts/main.scpt"
 install -m 755 icnspack-Build "$r/Scripts/icnspack-Build"
